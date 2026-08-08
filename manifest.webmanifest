@@ -1,12 +1,12 @@
 {
-  "name": "调度自动化值班题库·详解版",
+  "name": "值班题库 · 通勤刷题",
   "short_name": "值班题库",
-  "start_url": "./",
+  "description": "含逐题详细解析和术语说明的调度自动化运行值班持证上岗考试题库",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f8fb",
-  "theme_color": "#2457d6",
-  "description": "290道调度自动化运行值班题库，含学习解析、错题本、收藏和离线使用。",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
   "icons": [
     {
       "src": "icon-192.png",
